@@ -6,7 +6,7 @@
 
 **Solutions numériques sur-mesure & innovation NTIC au service de l'hygiène et de l'assainissement.**
 
-[![Website](https://img.shields.io/badge/Site-gleamsolutions.tech-1e2327?style=flat-square)](https://gleamsolutions.tech)
+[![Website](https://img.shields.io/badge/Site-gleamsolutions.tech-1e2327?style=flat-square)](https://www.gleamsolutions.tech)
 [![Contact](https://img.shields.io/badge/Contact-contact%40gleamsolutions.tech-1e2327?style=flat-square)](mailto:contact@gleamsolutions.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gleamsolutions1-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/gleamsolutions1)
 [![Instagram](https://img.shields.io/badge/Instagram-gleamsolutions1-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/gleamsolutions1)
@@ -56,7 +56,7 @@ Concevoir et déployer des solutions numériques fiables, accessibles et adapté
 - 📍 **Siège social** : 4, Avenue de l'Aéroport, Q/Plateau, C/Kananga, V/Kananga, Kasaï Occidental, RDC
 - 📞 **Téléphone** : +243 971 766 079
 - ✉️ **Email professionnel** : [contact@gleamsolutions.tech](mailto:contact@gleamsolutions.tech)
-- 🌍 **Site web** : [gleamsolutions.tech](https://gleamsolutions.tech)
+- 🌍 **Site web** : [gleamsolutions.tech](https://www.gleamsolutions.tech)
 
 <div align="center">
 <sub>© 2026 Gleam Solutions — G-SoluTech</sub>
